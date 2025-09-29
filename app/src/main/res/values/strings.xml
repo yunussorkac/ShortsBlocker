@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ShortsBlocker</string>
+    <string name="accessibility_service_description">This service blocks YouTube Shorts by preventing interactions with Shorts-related UI elements in the YouTube app.</string>
+
+</resources>
